@@ -41,6 +41,9 @@ const projects = [
 ]
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000' : '')
+).replace(/\/+$/, '')
 
 function ArrowIcon({ diagonal = false }) {
   return (
@@ -143,7 +146,7 @@ function App() {
     setFormNoticeType('')
 
     try {
-      const response = await fetch('http://localhost:5000/api/contact', {
+      const response = await fetch(`${API_BASE_URL}/api/contact`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(contact),

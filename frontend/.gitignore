@@ -13,6 +13,7 @@ dist-ssr
 *.local
 .env*
 !.env.example
+!.env.production
 coverage
 
 # Editor directories and files
