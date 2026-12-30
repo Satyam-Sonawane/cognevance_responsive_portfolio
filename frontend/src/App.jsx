@@ -116,7 +116,7 @@ const experience = [
     period: 'Full Stack Development Internship',
     role: 'Full Stack Web Developer Intern',
     company: 'Cognevance Technologies',
-    location: 'Internship',
+    location: 'Remote',
     overview: 'Worked on full-stack web development and developed a personal portfolio website, applying frontend, backend, and database concepts.',
     responsibilities: [
       'Developed a responsive personal portfolio using React.js.',
