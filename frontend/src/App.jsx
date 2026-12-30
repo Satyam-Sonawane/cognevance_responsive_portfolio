@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import brandSymbol from './assets/brand-symbol.png'
 import './App.css'
 
 const GITHUB_URL = 'https://github.com/Satyam-Sonawane'
@@ -326,7 +327,7 @@ function App() {
   return (
     <div className="site-shell">
       <header className="site-header">
-        <a className="brand" href="#home" onClick={closeMenu} aria-label="Satyam Sonawane, home"><span>S</span><i>.</i></a>
+        <a className="brand" href="#home" onClick={closeMenu} aria-label="Satyam Sonawane, home"><img src={brandSymbol} alt="" /></a>
         <button className={`menu-toggle ${menuOpen ? 'is-open' : ''}`} type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen((open) => !open)}><span /><span /></button>
         <nav className={`primary-navigation ${menuOpen ? 'is-open' : ''}`} id="primary-navigation" aria-label="Main navigation">
           <a href="#about" onClick={closeMenu}>About</a>
@@ -506,7 +507,7 @@ function App() {
 
       <footer className="site-footer">
         <div className="footer-inner section-wrap">
-          <a className="brand" href="#home" aria-label="Back to top"><span>S</span><i>.</i></a>
+          <a className="brand" href="#home" aria-label="Back to top"><img src={brandSymbol} alt="" /></a>
           <p>Built with curiosity and clean code.</p>
           <nav aria-label="Footer navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
           <div className="footer-social"><a href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub"><GithubIcon /></a><a href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedinIcon /></a></div>
