@@ -1,16 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-optical-sizing: auto;
   font-weight: 400;
-  color: #f0efe9;
-  background: #10110f;
-  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #10243a;
+  background: #fffefa;
+  --sans: 'Space Grotesk', 'Segoe UI', sans-serif;
   --mono: 'DM Mono', Consolas, monospace;
 
   scroll-behavior: smooth;
